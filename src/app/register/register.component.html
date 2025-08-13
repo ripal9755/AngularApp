@@ -1,0 +1,12 @@
+
+
+
+<form (ngSubmit)="onSubmit()">
+    <h1 id="mainHeading">Register Page</h1>
+
+    <input type="text" name="name" [(ngModel)]="name" placeholder="Enter your name">
+    <input type="email" name="email" [(ngModel)]="email" placeholder="Enter your email">
+    <input type="text" name="phone" [(ngModel)]="phone" placeholder="Enter your phonenumber">
+    <input type="password" name="password" [(ngModel)]='password' placeholder="Enter your password" />
+    <button type="submit" id="submit">Register</button>
+</form>
